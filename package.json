@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@react-pdf/renderer": "^4.5.1",
-    "axios": "^1.15.0",
+    "axios": "^1.16.0",
     "lightningcss": "^1.32.0",
     "lightningcss-darwin-arm64": "^1.32.0",
     "next": "16.2.4",
